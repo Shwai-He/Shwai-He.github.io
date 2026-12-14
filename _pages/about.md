@@ -64,7 +64,7 @@ Research Experience
     <div class="experience-entry__content">
       <div class="experience-entry__header">
         <span class="experience-entry__org"><a href="https://deepmind.google/" target="_blank" rel="noopener">Google DeepMind &amp; Ads</a></span>
-        <span class="experience-entry__date">05/2026 – Present</span>
+        <span class="experience-entry__date">05/2026 – 12/2026</span>
       </div>
       <div class="experience-entry__role">Student Researcher · Mountain View, CA</div>
       <div class="experience-entry__focus">Efficient Post-Training</div>
